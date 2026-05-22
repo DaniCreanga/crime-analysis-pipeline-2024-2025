@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment folders
+venv/
+.env/
+.venv/
+env/
+
+# Raw data files not uploaded to GitHub
+raw_data/
+
+# Enrichment data files not uploaded to GitHub
+enrichment_data/
+
+# Output files not uploaded to GitHub
+outputs/
+
+# Large data file types
+*.csv
+*.xlsx
+
+# Temporary files
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
